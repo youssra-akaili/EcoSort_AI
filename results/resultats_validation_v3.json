@@ -1,0 +1,44 @@
+{
+    "modele": "CNN V3 - MobileNetV2",
+    "date_evaluation": "2026-11-13T23:22:36",
+    "jeu_donnees": "validation",
+    "accuracy": 88.8,
+    "images_testees": 357,
+    "matrice_confusion": [
+        [
+            57,
+            0,
+            0,
+            3,
+            0
+        ],
+        [
+            0,
+            64,
+            3,
+            0,
+            8
+        ],
+        [
+            1,
+            4,
+            53,
+            1,
+            2
+        ],
+        [
+            5,
+            3,
+            1,
+            77,
+            3
+        ],
+        [
+            0,
+            3,
+            2,
+            1,
+            66
+        ]
+    ]
+}

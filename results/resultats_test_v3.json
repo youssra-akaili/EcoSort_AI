@@ -1,0 +1,459 @@
+{
+    "modele": "CNN V3 - MobileNetV2",
+    "dataset": "TrashNet",
+    "date_evaluation": "2026-11-13T23:22:51",
+    "jeu_donnees": "test",
+    "accuracy": 83.15,
+    "accuracy_test": 0.8314917127071824,
+    "images_testees": 362,
+    "nombre_images_test": 362,
+    "predictions_correctes": 301,
+    "predictions_incorrectes": 61,
+    "categories": [
+        {
+            "categorie": "Carton",
+            "precision": 79.17,
+            "rappel": 93.44,
+            "f1_score": 85.71,
+            "images_testees": 61,
+            "predictions_correctes": 57
+        },
+        {
+            "categorie": "Verre",
+            "precision": 82.09,
+            "rappel": 72.37,
+            "f1_score": 76.92,
+            "images_testees": 76,
+            "predictions_correctes": 55
+        },
+        {
+            "categorie": "Métal",
+            "precision": 79.73,
+            "rappel": 95.16,
+            "f1_score": 86.76,
+            "images_testees": 62,
+            "predictions_correctes": 59
+        },
+        {
+            "categorie": "Papier",
+            "precision": 91.36,
+            "rappel": 82.22,
+            "f1_score": 86.55,
+            "images_testees": 90,
+            "predictions_correctes": 74
+        },
+        {
+            "categorie": "Plastique",
+            "precision": 82.35,
+            "rappel": 76.71,
+            "f1_score": 79.43,
+            "images_testees": 73,
+            "predictions_correctes": 56
+        }
+    ],
+    "matrice_confusion": [
+        [
+            57,
+            0,
+            0,
+            4,
+            0
+        ],
+        [
+            0,
+            55,
+            11,
+            0,
+            10
+        ],
+        [
+            1,
+            1,
+            59,
+            0,
+            1
+        ],
+        [
+            12,
+            1,
+            2,
+            74,
+            1
+        ],
+        [
+            2,
+            10,
+            2,
+            3,
+            56
+        ]
+    ],
+    "images_mal_classees": [
+        {
+            "image": "dataset/test/cardboard/cardboard163.jpg",
+            "categorie_reelle": "Carton",
+            "categorie_predite": "Papier",
+            "confiance": 94.96
+        },
+        {
+            "image": "dataset/test/cardboard/cardboard190.jpg",
+            "categorie_reelle": "Carton",
+            "categorie_predite": "Papier",
+            "confiance": 76.51
+        },
+        {
+            "image": "dataset/test/cardboard/cardboard331.jpg",
+            "categorie_reelle": "Carton",
+            "categorie_predite": "Papier",
+            "confiance": 81.88
+        },
+        {
+            "image": "dataset/test/cardboard/cardboard353.jpg",
+            "categorie_reelle": "Carton",
+            "categorie_predite": "Papier",
+            "confiance": 66.55
+        },
+        {
+            "image": "dataset/test/glass/glass10.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Plastique",
+            "confiance": 61.36
+        },
+        {
+            "image": "dataset/test/glass/glass122.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 60.51
+        },
+        {
+            "image": "dataset/test/glass/glass141.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Plastique",
+            "confiance": 54.75
+        },
+        {
+            "image": "dataset/test/glass/glass158.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 65.98
+        },
+        {
+            "image": "dataset/test/glass/glass159.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 81.41
+        },
+        {
+            "image": "dataset/test/glass/glass167.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 66.06
+        },
+        {
+            "image": "dataset/test/glass/glass173.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 52.54
+        },
+        {
+            "image": "dataset/test/glass/glass213.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 52.92
+        },
+        {
+            "image": "dataset/test/glass/glass252.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 97.55
+        },
+        {
+            "image": "dataset/test/glass/glass264.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Plastique",
+            "confiance": 92.83
+        },
+        {
+            "image": "dataset/test/glass/glass287.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Plastique",
+            "confiance": 50.12
+        },
+        {
+            "image": "dataset/test/glass/glass294.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 99.13
+        },
+        {
+            "image": "dataset/test/glass/glass298.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 77.54
+        },
+        {
+            "image": "dataset/test/glass/glass350.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Plastique",
+            "confiance": 86.29
+        },
+        {
+            "image": "dataset/test/glass/glass353.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Plastique",
+            "confiance": 57.58
+        },
+        {
+            "image": "dataset/test/glass/glass385.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Plastique",
+            "confiance": 40.6
+        },
+        {
+            "image": "dataset/test/glass/glass406.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 89.5
+        },
+        {
+            "image": "dataset/test/glass/glass417.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Métal",
+            "confiance": 98.27
+        },
+        {
+            "image": "dataset/test/glass/glass54.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Plastique",
+            "confiance": 47.25
+        },
+        {
+            "image": "dataset/test/glass/glass65.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Plastique",
+            "confiance": 50.39
+        },
+        {
+            "image": "dataset/test/glass/glass66.jpg",
+            "categorie_reelle": "Verre",
+            "categorie_predite": "Plastique",
+            "confiance": 65.05
+        },
+        {
+            "image": "dataset/test/metal/metal146.jpg",
+            "categorie_reelle": "Métal",
+            "categorie_predite": "Verre",
+            "confiance": 84.0
+        },
+        {
+            "image": "dataset/test/metal/metal157.jpg",
+            "categorie_reelle": "Métal",
+            "categorie_predite": "Plastique",
+            "confiance": 58.46
+        },
+        {
+            "image": "dataset/test/metal/metal370.jpg",
+            "categorie_reelle": "Métal",
+            "categorie_predite": "Carton",
+            "confiance": 65.82
+        },
+        {
+            "image": "dataset/test/paper/paper122.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Plastique",
+            "confiance": 49.43
+        },
+        {
+            "image": "dataset/test/paper/paper190.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 63.4
+        },
+        {
+            "image": "dataset/test/paper/paper212.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 92.91
+        },
+        {
+            "image": "dataset/test/paper/paper223.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 59.88
+        },
+        {
+            "image": "dataset/test/paper/paper228.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Métal",
+            "confiance": 68.58
+        },
+        {
+            "image": "dataset/test/paper/paper235.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 60.95
+        },
+        {
+            "image": "dataset/test/paper/paper3.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Métal",
+            "confiance": 45.62
+        },
+        {
+            "image": "dataset/test/paper/paper314.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 99.63
+        },
+        {
+            "image": "dataset/test/paper/paper33.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 90.58
+        },
+        {
+            "image": "dataset/test/paper/paper370.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Verre",
+            "confiance": 70.41
+        },
+        {
+            "image": "dataset/test/paper/paper401.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 52.8
+        },
+        {
+            "image": "dataset/test/paper/paper462.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 88.19
+        },
+        {
+            "image": "dataset/test/paper/paper508.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 92.88
+        },
+        {
+            "image": "dataset/test/paper/paper533.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 89.19
+        },
+        {
+            "image": "dataset/test/paper/paper550.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 47.64
+        },
+        {
+            "image": "dataset/test/paper/paper594.jpg",
+            "categorie_reelle": "Papier",
+            "categorie_predite": "Carton",
+            "confiance": 81.63
+        },
+        {
+            "image": "dataset/test/plastic/plastic107.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Verre",
+            "confiance": 40.19
+        },
+        {
+            "image": "dataset/test/plastic/plastic123.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Métal",
+            "confiance": 51.05
+        },
+        {
+            "image": "dataset/test/plastic/plastic162.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Verre",
+            "confiance": 46.16
+        },
+        {
+            "image": "dataset/test/plastic/plastic199.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Métal",
+            "confiance": 69.99
+        },
+        {
+            "image": "dataset/test/plastic/plastic290.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Verre",
+            "confiance": 36.04
+        },
+        {
+            "image": "dataset/test/plastic/plastic31.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Verre",
+            "confiance": 83.82
+        },
+        {
+            "image": "dataset/test/plastic/plastic329.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Verre",
+            "confiance": 58.67
+        },
+        {
+            "image": "dataset/test/plastic/plastic346.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Verre",
+            "confiance": 86.83
+        },
+        {
+            "image": "dataset/test/plastic/plastic364.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Verre",
+            "confiance": 33.6
+        },
+        {
+            "image": "dataset/test/plastic/plastic383.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Verre",
+            "confiance": 64.13
+        },
+        {
+            "image": "dataset/test/plastic/plastic449.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Verre",
+            "confiance": 63.32
+        },
+        {
+            "image": "dataset/test/plastic/plastic457.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Papier",
+            "confiance": 61.75
+        },
+        {
+            "image": "dataset/test/plastic/plastic464.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Papier",
+            "confiance": 75.88
+        },
+        {
+            "image": "dataset/test/plastic/plastic465.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Papier",
+            "confiance": 54.03
+        },
+        {
+            "image": "dataset/test/plastic/plastic481.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Carton",
+            "confiance": 89.33
+        },
+        {
+            "image": "dataset/test/plastic/plastic482.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Carton",
+            "confiance": 88.1
+        },
+        {
+            "image": "dataset/test/plastic/plastic94.jpg",
+            "categorie_reelle": "Plastique",
+            "categorie_predite": "Verre",
+            "confiance": 83.12
+        }
+    ]
+}

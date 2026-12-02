@@ -1,0 +1,14 @@
+{
+    "modele": "EcoSort CNN V2",
+    "dataset": "TrashNet",
+    "categories": [
+        "cardboard",
+        "glass",
+        "metal",
+        "paper",
+        "plastic"
+    ],
+    "nombre_images_test": 362,
+    "accuracy_test": 0.5939226746559143,
+    "loss_test": 0.9909868836402893
+}

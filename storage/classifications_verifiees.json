@@ -1,0 +1,37 @@
+[
+  {
+    "image_id": "7d2be3308b6c63366958a8e4b2fa53441e8e307188c93aeed6e12595417ae6da",
+    "reelle": "plastic",
+    "predite": "plastic",
+    "groupe": "test",
+    "date": "2026-11-13T23:18:15"
+  },
+  {
+    "image_id": "484eb939d454f188675a762a6b3bd286fc02002430ed5621b26009fa7ff16598",
+    "reelle": "plastic",
+    "predite": "plastic",
+    "groupe": "validation",
+    "date": "2026-11-14T00:00:23"
+  },
+  {
+    "image_id": "9d5c3cac8000bb7bb74b939a20d4fe581c37ad0fd455b56b4695d1cfeea24889",
+    "reelle": "cardboard",
+    "predite": "paper",
+    "groupe": "test",
+    "date": "2026-11-14T00:02:26"
+  },
+  {
+    "image_id": "5dfc2826aa84c5b298bffae414390d57eafd14a19d6462656891810261b01494",
+    "reelle": "glass",
+    "predite": "glass",
+    "groupe": "test",
+    "date": "2026-11-16T19:49:57"
+  },
+  {
+    "image_id": "0a44ac0e4b7492b231a797fd33ed730333d2b35e4810fd6cd59ccad3a0785194",
+    "reelle": "glass",
+    "predite": "glass",
+    "groupe": "test",
+    "date": "2026-11-17T18:05:12"
+  }
+]
